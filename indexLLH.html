@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>利乐衡金子 | LiLeHeng Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --deep-black: #000000;
+            --soft-grey: #1d1d1f;
+            --glass-white: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            background-color: var(--deep-black);
+            color: #f5f5f7;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* 隐藏滚动条 */
+        ::-webkit-scrollbar { width: 0px; }
+
+        .glass-panel {
+            background: var(--glass-white);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f9e29c 0%, #d4af37 50%, #8a6d3b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px; left: 0; width: 0; height: 1px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after { width: 100%; }
+
+        section { min-height: 100vh; padding: 100px 20px; display: flex; flex-direction: column; justify-content: center; }
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        .vault-status {
+            width: 12px; height: 12px; background: #32d74b; border-radius: 50%;
+            box-shadow: 0 0 10px #32d74b;
+            display: inline-block; margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 w-full z-[1000] border-b border-white/10 bg-black/80 backdrop-blur-lg">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-tighter gold-gradient-text">利楽衡金子有限公司</div>
+            <div class="hidden md:flex space-x-10 text-xs uppercase tracking-widest font-medium text-gray-400">
+                <a href="#li" class="hover:text-white">利 · 财富</a>
+                <a href="#le" class="hover:text-white">楽 · 艺术</a>
+                <a href="#heng" class="hover:text-white">衡 · 引擎</a>
+                <a href="#vault" class="hover:text-white">金库审计</a>
+                <a href="#vision" class="hover:text-white">品牌愿景</a>
+            </div>
+            <button class="bg-white text-black px-6 py-2 rounded-full text-xs font-bold hover:bg-gold transition">终端登录</button>
+        </div>
+    </nav>
+
+    <!-- Page 1: Vision (Home) -->
+    <section id="vision" class="items-center text-center">
+        <h2 class="reveal text-gray-500 text-sm font-bold tracking-[0.3em] mb-4 uppercase">LiLeHeng Gold & Wealth</h2>
+        <h1 class="reveal text-6xl md:text-8xl font-bold tracking-tighter mb-8 leading-none">
+            衡定未来的<br><span class="gold-gradient-text">极致财富</span>
+        </h1>
+        <p class="reveal text-gray-400 text-lg md:text-xl max-w-3xl mx-auto font-light leading-relaxed">
+            利以载道，楽享人生，衡定万物。利乐衡不仅是一家金子有限公司，更是实物资产在Web3时代下的先锋艺术。
+        </p>
+        <div class="reveal mt-12 animate-bounce text-gray-600">
+            <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </section>
+
+    <!-- Page 2: 利 (Li) - 财富重塑 -->
+    <section id="li" class="bg-[#050505]">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div class="reveal">
+                <span class="text-gold font-mono tracking-widest">CHAPTER 01 / 利</span>
+                <h2 class="text-5xl font-bold mt-6 mb-8">物理金砖的<br>数字化流动性</h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">
+                    我们通过 LLH-LGT (Liquid Gold Token) 将伦敦金库的 400 盎司标准金砖切割至 0.001 克级别。
+                    每一枚代币都拥有实物金砖的唯一序列号，并可在全球任何 LLH 柜台实时兑换实物。
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="glass-panel p-6">
+                        <div class="text-3xl font-bold mb-2">4.85%</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-tighter">年化黄金租赁收益</div>
+                    </div>
+                    <div class="glass-panel p-6">
+                        <div class="text-3xl font-bold mb-2">0.00ms</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-tighter">链上结算时延</div>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal relative">
+                <div class="w-full h-96 glass-panel flex items-center justify-center relative overflow-hidden">
+                    <!-- 模拟金砖 3D 视觉效果 -->
+                    <div class="w-64 h-32 bg-gradient-to-br from-[#f9e29c] to-[#8a6d3b] rounded-sm shadow-2xl rotate-[15deg] transform hover:rotate-0 transition-transform duration-700"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                    <div class="absolute bottom-10 left-10 text-xs font-mono text-white/50">SERIAL NO: LLH-2025-G889</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3: 楽 (Le) - 艺术生活 -->
+    <section id="le" class="bg-white text-black overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal text-center mb-20">
+                <span class="text-gray-400 font-mono tracking-widest uppercase text-sm">Chapter 02 / 楽</span>
+                <h2 class="text-6xl font-bold mt-4 tracking-tighter">当财富遇见<span class="italic">MAYHEM</span></h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="reveal glass-panel !bg-gray-100 !border-none p-10 group cursor-pointer">
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-gold transition">Club LE 会员</h3>
+                    <p class="text-gray-600 text-sm">不仅是理财，更是进入全球顶级社交圈的门票。持有 1kg 黄金等值代币即自动激活。</p>
+                </div>
+                <div class="reveal glass-panel !bg-black !text-white p-10 relative overflow-hidden h-[400px]">
+                    <h3 class="text-2xl font-bold mb-4">先锋艺术巡展</h3>
+                    <p class="text-gray-400 text-sm mb-20">不管了，阿帕次阿帕次。</p>
+                    <div class="absolute -bottom-10 -right-10 text-[120px] font-black opacity-10">ART</div>
+                </div>
+                <div class="reveal glass-panel !bg-gray-100 !border-none p-10">
+                    <h3 class="text-2xl font-bold mb-4">乐享礼宾</h3>
+                    <p class="text-gray-600 text-sm">24/7 私人管家，协助完成从离岸信托建立到私人飞机租赁的所有繁杂事务。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4: 衡 (Heng) - 算法引擎 -->
+    <section id="heng" class="bg-black">
+        <div class="max-w-7xl mx-auto flex flex-col items-center">
+            <div class="reveal text-center max-w-2xl">
+                <span class="text-gold font-mono tracking-widest uppercase">Chapter 03 / 衡</span>
+                <h2 class="text-5xl font-bold mt-6 mb-10">衡·AI 神经网络<br>动态波动对冲</h2>
+                <div class="p-10 glass-panel border-gold/30">
+                    <p class="text-gray-300 font-light text-left leading-relaxed">
+                        “衡”引擎通过捕捉全球 24 个时区的地缘政治情绪、利率变动与大宗商品流向，利用非线性回归模型对您的黄金资产进行实时套期保值。
+                    </p>
+                    <div class="mt-8 flex justify-between items-center text-sm border-t border-white/10 pt-6">
+                        <span class="text-gold">● 引擎状态: 运行中</span>
+                        <span class="font-mono">Alpha: +12.4% / Vol: 2.1%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5: 仓储与审计 (Vault) -->
+    <section id="vault">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div class="reveal">
+                    <h2 class="text-4xl font-bold">全球金库网络</h2>
+                    <p class="text-gray-500 mt-4">实时、透明、不可篡改的资产底座</p>
+                </div>
+                <div class="reveal mt-8 md:mt-0">
+                    <button class="border border-white/20 px-8 py-3 rounded-full hover:bg-white hover:text-black transition uppercase text-xs tracking-widest">查看实时审计报告</button>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="reveal glass-panel p-8">
+                    <div class="vault-status"></div><span class="text-sm font-bold uppercase">苏黎世 (ZH)</span>
+                    <p class="mt-4 text-xs text-gray-500 tracking-tighter">储备量: 14,200 KG</p>
+                </div>
+                <div class="reveal glass-panel p-8" style="transition-delay: 0.1s;">
+                    <div class="vault-status"></div><span class="text-sm font-bold uppercase">新加坡 (SG)</span>
+                    <p class="mt-4 text-xs text-gray-500 tracking-tighter">储备量: 8,450 KG</p>
+                </div>
+                <div class="reveal glass-panel p-8" style="transition-delay: 0.2s;">
+                    <div class="vault-status"></div><span class="text-sm font-bold uppercase">伦敦 (LDN)</span>
+                    <p class="mt-4 text-xs text-gray-500 tracking-tighter">储备量: 22,100 KG</p>
+                </div>
+                <div class="reveal glass-panel p-8" style="transition-delay: 0.3s;">
+                    <div class="vault-status"></div><span class="text-sm font-bold uppercase">迪拜 (DXB)</span>
+                    <p class="mt-4 text-xs text-gray-500 tracking-tighter">储备量: 6,700 KG</p>
+                </div>
+            </div>
+
+            <footer class="mt-32 pt-20 border-t border-white/10 flex flex-col md:flex-row justify-between text-gray-600 text-[10px] uppercase tracking-widest">
+                <div>&copy; 2025 LiLeHeng Gold & Wealth Co., Ltd.</div>
+                <div class="mt-4 md:mt-0 space-x-6">
+                    <a href="#">隐私协议</a>
+                    <a href="#">合规说明</a>
+                    <a href="#">联系我们</a>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+    <script>
+        // 滚动触发逻辑
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
